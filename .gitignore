@@ -9,3 +9,13 @@ mobile/mobile/
 mobile/android/.gradle/
 mobile/android/build/
 mobile/android/app/build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
+*.log
